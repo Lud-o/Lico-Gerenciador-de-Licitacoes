@@ -1,4 +1,27 @@
-# 📋 Lico — Gerenciador de Licitações
+# Lico — Gerenciador de Licitações
+
+Aplicação web responsiva para gestão de licitações públicas voltada a microempresas. O **Lico** centraliza a busca de editais na API do **Portal Nacional de Contratações Públicas (PNCP)**, o acompanhamento das etapas em um **quadro Kanban**, o controle de validade de **certidões da empresa** e o histórico de participações[cite: 10].
+
+## Funcionalidades
+
+- **Autenticação (2FA):** Login com e-mail, senha e código de acesso (via e-mail ou aplicativo autenticador)[cite: 12, 14].
+- **Busca no PNCP:** Consulta de editais com filtros por palavras-chave, ano, número do processo/edital e situação, com importação direta para o quadro[cite: 12, 15].
+- **Quadro Kanban:** Acompanhamento das licitações nas etapas fixas: *Em Análise*, *Preparando Proposta*, *Proposta Enviada*, *Em Disputa* e *Resultado*[cite: 14].
+- **Documentos da Licitação:** Anexo e visualização de editais, propostas e ordens de compra (PDF, DOCX, XLSX, JPG, PNG até 20 MB)[cite: 12, 14, 21].
+- **Controle de Certidões:** Cadastro de documentos da empresa com alerta automático de vencimento (*Válido*, *A vencer em até 30 dias* ou *Vencido*)[cite: 12, 15].
+- **Histórico:** Consulta completa de licitações ativas e arquivadas (nenhum registro é excluído permanentemente)[cite: 12, 14].
+- **Visão Geral:** Painel com indicadores por etapa, próximos prazos de disputa e pendências de documentação[cite: 12, 15].
+
+## Como executar (Docker)
+
+```bash
+# Clone o repositório
+git clone [https://github.com/SEU-USUARIO/Lico-Gerenciador-de-Licitacoes.git](https://github.com/SEU-USUARIO/Lico-Gerenciador-de-Licitacoes.git)
+cd Lico-Gerenciador-de-Licitacoes
+
+# Configure as variáveis de ambiente e suba os contêineres
+cp .env.example .env
+docker compose up -d --build# 📋 Lico — Gerenciador de Licitações
 
 ![Status](https://img.shields.io/badge/Status-Em_Desenvolvimento-blue)
 ![Instituição](https://img.shields.io/badge/CEFET--MG-Campus_Timóteo-green)
